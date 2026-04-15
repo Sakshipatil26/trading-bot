@@ -1,6 +1,0 @@
-2026-04-16 01:35:47,448 - INFO - Request: BTCUSDT BUY MARKET qty=0.01 price=None
-2026-04-16 01:35:48,449 - INFO - Response: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'orderId': 443481, 'executedQty': '0.01', 'avgPrice': '0'}
-2026-04-16 01:36:00,939 - INFO - Request: BTCUSDT SELL LIMIT qty=0.01 price=70000
-2026-04-16 01:36:01,940 - INFO - Response: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'orderId': 115480, 'executedQty': '0', 'avgPrice': '70000'}
-2026-04-16 01:38:00,398 - INFO - Request: BTCUSDT BUY MARKET qty=0.02 price=None
-2026-04-16 01:38:01,399 - INFO - Response: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'orderId': 637847, 'executedQty': '0.02', 'avgPrice': '0'}
